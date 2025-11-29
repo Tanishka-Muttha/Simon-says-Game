@@ -1,0 +1,112 @@
+*{
+    text-align: center;
+}
+
+.body{
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.btn{
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 2px solid black;
+    margin: 1.6rem;
+}
+
+.red{
+    background-color: #e23d6f;
+}
+
+.blue{
+    background-color: #1897be;
+}
+
+.orange{
+    background-color: #f99233;
+}
+
+.purple{
+    background-color: #7128cb;
+}
+
+.Flash{
+    background-color: white;
+}
+.container{
+    background:yellow ;
+}
+.btn:hover{
+    animation: zoom-out 1s linear infinite;
+}
+
+
+
+
+
+
+.message-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 4rem;
+    font-weight: bold;
+    color: #333;
+    animation: popIn 1s ease;
+    z-index: 999;
+}
+/* 
+@keyframes popIn {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+ 
+
+.battle-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.player .btn {
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 15%;
+    border: 2px solid black;
+}
+
+.player1 .q, .player2 .u { background-color: orange; }
+.player1 .w, .player2 .i { background-color: red; }
+.player1 .a, .player2 .j { background-color: blue; }
+.player1 .s, .player2 .k { background-color: purple; }
+
+.Flash {
+    background-color: white !important;
+} */
